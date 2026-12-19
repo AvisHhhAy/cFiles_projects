@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\avish\\Desktop\\os\\c_files\\IDFpractice\\IATHooking\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CD27B43-E8A9-461B-A4D4-D70F43CD0F3C}|IATHooking.vcxproj|C:\\Users\\avish\\Desktop\\os\\c_files\\IDFpractice\\IATHooking\\IATHooiking.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5CD27B43-E8A9-461B-A4D4-D70F43CD0F3C}|IATHooking.vcxproj|solutionrelative:IATHooiking.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\avish\\Downloads\\IATHooking.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\avish\\Downloads\\IATHooking (1).cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IATHooking.cpp",
+              "DocumentMoniker": "C:\\Users\\avish\\Downloads\\IATHooking.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Downloads\\IATHooking.cpp",
+              "ToolTip": "C:\\Users\\avish\\Downloads\\IATHooking.cpp",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Downloads\\IATHooking.cpp",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAAAF0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-10T07:43:40.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IATHooking (1).cpp",
+              "DocumentMoniker": "C:\\Users\\avish\\Downloads\\IATHooking (1).cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Downloads\\IATHooking (1).cpp",
+              "ToolTip": "C:\\Users\\avish\\Downloads\\IATHooking (1).cpp",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Downloads\\IATHooking (1).cpp",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAwwIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-10T07:43:04.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IATHooiking.c",
+              "DocumentMoniker": "C:\\Users\\avish\\Desktop\\os\\c_files\\IDFpractice\\IATHooking\\IATHooiking.c",
+              "RelativeDocumentMoniker": "IATHooiking.c",
+              "ToolTip": "C:\\Users\\avish\\Desktop\\os\\c_files\\IDFpractice\\IATHooking\\IATHooiking.c",
+              "RelativeToolTip": "IATHooiking.c",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAewD8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-10T07:42:35.144Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

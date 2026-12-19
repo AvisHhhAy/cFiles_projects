@@ -1,0 +1,13 @@
+﻿  IATHooiking.c
+C:\Users\avish\Desktop\os\c_files\IDFpractice\IATHooking\IATHooiking.c(18,27): warning C4311: 'type cast': pointer truncation from 'void (__cdecl *)()' to 'DWORD'
+C:\Users\avish\Desktop\os\c_files\IDFpractice\IATHooking\IATHooiking.c(65,22): warning C4311: 'type cast': pointer truncation from 'HMODULE' to 'DWORD'
+C:\Users\avish\Desktop\os\c_files\IDFpractice\IATHooking\IATHooiking.c(69,14): warning C4312: 'type cast': conversion from 'DWORD' to 'PIMAGE_DOS_HEADER' of greater size
+C:\Users\avish\Desktop\os\c_files\IDFpractice\IATHooking\IATHooiking.c(76,13): warning C4312: 'type cast': conversion from 'unsigned long' to 'PIMAGE_NT_HEADERS' of greater size
+C:\Users\avish\Desktop\os\c_files\IDFpractice\IATHooking\IATHooiking.c(82,17): warning C4133: '=': incompatible types - from 'IMAGE_OPTIONAL_HEADER64 *' to 'PIMAGE_OPTIONAL_HEADER32'
+C:\Users\avish\Desktop\os\c_files\IDFpractice\IATHooking\IATHooiking.c(89,21): warning C4312: 'type cast': conversion from 'unsigned long' to 'PIMAGE_IMPORT_DESCRIPTOR' of greater size
+C:\Users\avish\Desktop\os\c_files\IDFpractice\IATHooking\IATHooiking.c(94,9): error C2231: '.Characteristics': left operand points to 'struct', use '->'
+C:\Users\avish\Desktop\os\c_files\IDFpractice\IATHooking\IATHooiking.c(95,14): warning C4312: 'type cast': conversion from 'unsigned long' to 'char *' of greater size
+C:\Users\avish\Desktop\os\c_files\IDFpractice\IATHooking\IATHooiking.c(113,13): warning C4312: 'type cast': conversion from 'unsigned long' to 'PIMAGE_THUNK_DATA' of greater size
+C:\Users\avish\Desktop\os\c_files\IDFpractice\IATHooking\IATHooiking.c(114,13): warning C4312: 'type cast': conversion from 'unsigned long' to 'PIMAGE_THUNK_DATA' of greater size
+C:\Users\avish\Desktop\os\c_files\IDFpractice\IATHooking\IATHooiking.c(129,41): warning C4244: '=': conversion from 'ULONGLONG' to 'DWORD', possible loss of data
+C:\Users\avish\Desktop\os\c_files\IDFpractice\IATHooking\IATHooiking.c(128,8): warning C4047: 'initializing': 'DWORD' differs in levels of indirection from 'void *'
