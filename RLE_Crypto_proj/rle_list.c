@@ -48,13 +48,14 @@ STATUS_e encrypt_List(RLENode* head){
     if (head == NULL){
         return ERROR_NULL_POINTER_EXCEPTION;
     }
+    RLENode* temp = head;
     STATUS_e status;
-    while(head != NULL){
-        status = encrypt_byte(head->character,CRYPTO_KEY,&head->character);
+    while(temp != NULL){
+        status = encrypt_byte(temp->character,CRYPTO_KEY,&temp->character);
         if (status != STATUS_SUCCESS){
             return status;
         }
-        head = head->next;
+        temp = temp->next;
     }
     return STATUS_SUCCESS;
 }
@@ -63,13 +64,14 @@ STATUS_e decrypt_List(RLENode* head){
     if (head == NULL){
         return ERROR_NULL_POINTER_EXCEPTION;
     }
+    RLENode* temp = head;
     STATUS_e status;
-    while(head != NULL){
-        status = decrypt_byte(head->character,CRYPTO_KEY,&head->character);
+    while(temp != NULL){
+        status = decrypt_byte(temp->character,CRYPTO_KEY,&temp->character);
         if (status != STATUS_SUCCESS){
             return status;
         }
-        head = head->next;
+        temp = temp->next;
     }
     return STATUS_SUCCESS;
 }
@@ -118,7 +120,8 @@ STATUS_e decompress_list(RLENode* head , char** res){
     size_t index = 0;
     while(head){
         for(size_t i = 0; i<(size_t)head->freq;i++){
-            if(index >= FILE_SIZE -1 ){
+            if(index > FILE_SIZE -1 ){
+                printf("in compress_string : -> fileSize eq -> %d\n", FILE_SIZE);
                 free(temp);
                 *res = NULL;
                 return ERROR_BUFFER_OVERFLOW;

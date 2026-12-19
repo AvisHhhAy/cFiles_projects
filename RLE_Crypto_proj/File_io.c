@@ -12,7 +12,7 @@ STATUS_e write_File(char *buffer, const char *fileName)
     }
     FILE *file = NULL;
 
-    if (fopen_s(&file, fileName, "w") != STATUS_SUCCESS)
+    if (fopen_s(&file, fileName, "wb") != STATUS_SUCCESS)
     {
         printf("file not found");
         return ERROR_FILE_NOT_FOUND;
@@ -57,7 +57,6 @@ STATUS_e read_File(char **buffer, const char *fileName)
     if (temp == NULL)
     {
         fclose(pFile);
-        printf("got stuck\n");
         return ERROR_MEMORY_ALLOCATION_FAILED;
     }
 

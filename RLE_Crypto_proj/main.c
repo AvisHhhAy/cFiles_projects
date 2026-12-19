@@ -27,35 +27,13 @@ int main(){
     }
     printList(temp);
     encrypt_List(temp);
-    decompress_list(temp,&buf);
+    decrypt_List(temp);
+    printf("decompress returned : %d \n",decompress_list(temp,&buf));
+    printf("buffer: ------------> %s \n", buf);
     write_File(buf,FILE_NAME);
     
     free(buf);
     free_list(&temp);
-    // RLENode* test = NULL;
-    // int status = createNode(&test,'a',10);
-    // if(status != STATUS_SUCCESS){
-    //     printf("bye\n");
-    //     return status;
-    // }
-    // status = append_node(test,'b',20);
-    // if (status != STATUS_SUCCESS){
-    //     return status;
-    // }
-
-   
-    // printList(test);
-    // printf("i did good\n");
-    
-    // free_list(&test);
-   
-    
-
-    
-    
-
-
-
     return STATUS_SUCCESS;
 
     
